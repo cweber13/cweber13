@@ -1,5 +1,5 @@
 ## Hi there 👋
-Im currently working on a stock analysis
+Im currently working on a stock analysis!
 
 <!--
 **cweber13/cweber13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
