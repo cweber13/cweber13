@@ -1,5 +1,12 @@
 ## Hi there 👋
-Im currently working on a stock analysis!
+I am interested in learning the basics of coding. I am working on getting more used to the syntax in these coding languages.
+One of my favorite hobbies is strength training!
+
+Carlo Weber
+Elon University | 3+1 BSBA/MSBA student
+Finance |  Business Analytics
+Class of 2027
+(404) 513-8799
 
 <!--
 **cweber13/cweber13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
